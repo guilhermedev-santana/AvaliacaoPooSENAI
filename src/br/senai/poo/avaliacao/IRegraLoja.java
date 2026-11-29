@@ -1,6 +1,5 @@
 package br.senai.poo.avaliacao;
 
-import java.util.ArrayList;
 import java.util.List;
 
 public interface IRegraLoja {

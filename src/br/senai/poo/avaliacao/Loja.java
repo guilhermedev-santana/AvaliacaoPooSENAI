@@ -1,8 +1,4 @@
-'package br.senai.poo.avaliacao;
-
-import br.senai.poo.avaliacao.CategoriaProdutoEnum;
-import br.senai.poo.avaliacao.Eletronico;
-import br.senai.poo.avaliacao.IRegraLoja;
+package br.senai.poo.avaliacao;
 
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -27,7 +23,9 @@ public class Loja implements IRegraLoja {
 
         Integer quantidade = 0;
         for (Eletronico e : produtos) {
-            quantidade++;
+            if (e.getCategoria() == eletronico.getCategoria()) {
+                quantidade++;
+            }
         }
 
         if (quantidade > eletronico.getCategoria().getLimiteMaximo()) {

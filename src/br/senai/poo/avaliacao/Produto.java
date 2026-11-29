@@ -1,3 +1,4 @@
+
 package br.senai.poo.avaliacao;
 
 public abstract class Produto {
@@ -25,7 +26,7 @@ public abstract class Produto {
     }
 
     public void setPreco(Double preco) {
-        if (preco <= 0 || preco == null) {
+        if (preco == null || preco <= 0) {
             throw new IllegalArgumentException("Preço Inválido");
         }
         this.preco = preco;
@@ -36,7 +37,7 @@ public abstract class Produto {
     }
 
     public void setCodigo(Integer codigo) {
-        if (codigo <= 0 || codigo == null) {
+        if (codigo == null || codigo <= 0) {
             throw new IllegalArgumentException("Código Inválido");
         }
         this.codigo = codigo;

@@ -43,4 +43,6 @@ public abstract class Produto {
     }
 
     public abstract String exibirInformacoes();
+
+    public abstract String exibirInformacoes(Boolean detalhado);
 }
